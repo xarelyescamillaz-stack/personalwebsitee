@@ -1,0 +1,10 @@
+    <div>
+      <table border="1">
+        <tr><th>Course Name</th><th>Section #</th><th>No. of Credits</th><th>Days</th></tr>
+        <tr><td>IS 312</td><td>03</td><td>3</td><td>Mon/Wed</td></tr>
+        <tr><td>MKT 348</td><td></td><td>3</td><td>Mon/Wed</td></tr>
+        <tr><td>MKT 448</td><td>03</td><td>3</td><td>Mon/Wed</td></tr>
+        <tr><td>BANA 320</td><td></td><td>3</td><td>Tue</td></tr>
+        <tr><td>SOM 306</td><td></td><td>3</td><td>Thu</td></tr>
+      </table>
+    </div>
